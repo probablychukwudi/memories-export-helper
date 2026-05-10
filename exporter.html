@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Memories Export Helper</title>
+    <link rel="stylesheet" href="exporter.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <img class="brand-mark" src="assets/icons/icon48.png" alt="">
+          <div>
+            <h1>Memories Export Helper</h1>
+            <p>Local export for user-selected media folders.</p>
+          </div>
+        </div>
+        <span class="privacy-pill">Local only</span>
+      </header>
+
+      <section class="workspace" aria-label="Export workspace">
+        <aside class="setup-panel" aria-label="Export setup">
+          <div class="folder-field">
+            <div>
+              <label for="sourcePath">Source folder</label>
+              <p id="sourceHint">Choose an unzipped Snapchat data export, Memories folder, or media folder.</p>
+            </div>
+            <button id="chooseSource" class="secondary-button" type="button">Choose</button>
+            <output id="sourcePath" class="path-output" aria-live="polite">No folder selected</output>
+          </div>
+
+          <div class="folder-field">
+            <div>
+              <label for="destinationPath">Destination folder</label>
+              <p id="destinationHint">Choose where the copied export should be created.</p>
+            </div>
+            <button id="chooseDestination" class="secondary-button" type="button">Choose</button>
+            <output id="destinationPath" class="path-output" aria-live="polite">No folder selected</output>
+          </div>
+
+          <fieldset class="options-group">
+            <legend>Export options</legend>
+            <label class="check-row">
+              <input id="includeImages" type="checkbox" checked>
+              <span>Images</span>
+            </label>
+            <label class="check-row">
+              <input id="includeVideos" type="checkbox" checked>
+              <span>Videos</span>
+            </label>
+            <label class="check-row">
+              <input id="preserveFolders" type="checkbox" checked>
+              <span>Preserve folder structure</span>
+            </label>
+            <label class="check-row">
+              <input id="writeReport" type="checkbox" checked>
+              <span>Create export report</span>
+            </label>
+          </fieldset>
+
+          <button id="startExport" class="primary-button" type="button" disabled>Start export</button>
+        </aside>
+
+        <section class="status-panel" aria-label="Export status">
+          <div class="status-header">
+            <div>
+              <h2>Export queue</h2>
+              <p id="statusText" aria-live="polite">Select a source and destination folder.</p>
+            </div>
+            <span id="countBadge" class="count-badge">0 files</span>
+          </div>
+
+          <div class="progress-track" aria-label="Export progress">
+            <div id="progressBar" class="progress-bar"></div>
+          </div>
+
+          <dl class="stats-grid">
+            <div>
+              <dt>Found</dt>
+              <dd id="foundCount">0</dd>
+            </div>
+            <div>
+              <dt>Copied</dt>
+              <dd id="copiedCount">0</dd>
+            </div>
+            <div>
+              <dt>Skipped</dt>
+              <dd id="skippedCount">0</dd>
+            </div>
+            <div>
+              <dt>Errors</dt>
+              <dd id="errorCount">0</dd>
+            </div>
+          </dl>
+
+          <div class="log-wrap">
+            <div class="log-title">Activity</div>
+            <ol id="activityLog" class="activity-log" aria-live="polite"></ol>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="exporter.js"></script>
+  </body>
+</html>

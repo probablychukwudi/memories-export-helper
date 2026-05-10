@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Memories Export Helper icon">
+  <defs>
+    <linearGradient id="folderGradient" x1="24" y1="42" x2="100" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffc00"/>
+      <stop offset="1" stop-color="#ffc400"/>
+    </linearGradient>
+    <linearGradient id="greenGradient" x1="64" y1="56" x2="64" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9fe33d"/>
+      <stop offset="1" stop-color="#58b919"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="96" height="96" rx="24" fill="#ffffff"/>
+  <circle cx="64" cy="64" r="42" fill="#151b22"/>
+  <path d="M26 54c0-5 4-9 9-9h21c3 0 6 1 8 4l5 6h24c5 0 9 4 9 9v29c0 6-4 10-10 10H36c-6 0-10-4-10-10V54z" fill="#ffffff"/>
+  <path d="M31 62c0-4 3-7 7-7h18c2 0 4 1 6 3l6 7h22c4 0 7 3 7 7v20c0 4-3 7-7 7H38c-4 0-7-3-7-7V62z" fill="url(#folderGradient)"/>
+  <path d="M50 41h16c4 0 7 3 7 7v19H43V48c0-4 3-7 7-7z" fill="#ffffff" transform="rotate(-8 58 54)"/>
+  <path d="M49 61l8-10 8 7 4-5 8 8v6H49v-6z" fill="#151b22"/>
+  <circle cx="54" cy="49" r="5" fill="#ffcf00"/>
+  <path d="M76 40h17c4 0 7 3 7 7v21c0 4-3 7-7 7H76V40z" fill="#ffffff" transform="rotate(8 88 58)"/>
+  <path d="M85 53l12 7-12 8V53z" fill="#151b22"/>
+  <path d="M64 67c4 0 7 3 7 7v7h6c4 0 6 5 3 8l-12 13c-2 3-6 3-8 0L48 89c-3-3-1-8 3-8h6v-7c0-4 3-7 7-7z" fill="#ffffff"/>
+  <path d="M64 72c1 0 2 1 2 2v12h10L64 99 52 86h10V74c0-1 1-2 2-2z" fill="url(#greenGradient)"/>
+</svg>
